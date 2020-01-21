@@ -21,6 +21,12 @@ arg가 세개. 1) 어떤 축을 따라서, 2) 어떤 사이즈의 커널로(무�
 3은 그래서 보통 값이 1. 무시해도 좋다.<br>
 원래는 모든 패치를 얻어내는 다음 코드를 이해하려다가 한참 걸림
 ```python
+'''
+implementation of attention module
+most codes are borrowed from:
+1. https://github.com/WonwoongCho/Generative-Inpainting-pytorch/pull/5/commits/9c16537cd123b74453a28cd4e25d3db0505e5881
+2. https://github.com/DAA233/generative-inpainting-pytorch/blob/master/model/networks.py
+'''
 # extract patches
 def extract_patches(x, kernel=3, stride=1):
     if kernel != 1:
