@@ -570,7 +570,7 @@ tensor([[[[[[0.1052, 0.2945],
 ```
 그래서 2x2의 패치를 얻어낼 때, x축에대해 한번, y축에 대해 한번 하고 나면 2x2패치가 얻어짐.<br>
 그러면 여기서 의문이, `permute`를 안하고 하면 어떻게 되나. 이래도 되어야 하지 않나<br>
-해보면 잘 되고, 얻어지는 패치의 순서만 다르다.
+해보면 잘 되고, 얻어지는 패치의 순서만 다르다.(따라서 나중에 `fold`할 때도 다르다)
 ```python
 # https://pytorch.org/docs/stable/tensors.html#torch.Tensor.unfold
 from torch.nn import functional as f
