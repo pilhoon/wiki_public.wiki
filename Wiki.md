@@ -1,3 +1,4 @@
 Welcome to the wiki_public wiki!
 
-[[pytorch]]
+- [[pytorch]]
+- [extract images from a pdf file](https://github.com/pilhoon/wiki_public/issues/4#issue-589807026)
