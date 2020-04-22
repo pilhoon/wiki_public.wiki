@@ -9,5 +9,6 @@ Welcome to the wiki_public wiki!
 - [shell commands](https://github.com/pilhoon/wiki_public/issues/10)
 - dl
   - [bert 3d explanation](https://peltarion.com/knowledge-center/documentation/modeling-view/build-an-ai-model/blocks/bert-encoder?fbclid=IwAR0li1wf6kJnZ2rrqIMo_nnKHTVUARBH5ZIfxSvrOSmUZV4yq6wEL8CQT2s)
+  - ohem [ref](https://github.com/pilhoon/todolists/issues/168#issuecomment-604383600)
 - etc
   - [images to a pdf](https://github.com/pilhoon/wiki_public/issues/11)
