@@ -10,6 +10,7 @@ Welcome to the wiki_public wiki!
 - [sqlite](https://github.com/pilhoon/wiki_public/issues/9)
 - [shell commands](https://github.com/pilhoon/wiki_public/issues/10)
 - [latex](https://github.com/pilhoon/wiki_public/issues/15)
+- [git](https://github.com/pilhoon/wiki_public/issues/14)
 - dl
   - [bert 3d explanation](https://peltarion.com/knowledge-center/documentation/modeling-view/build-an-ai-model/blocks/bert-encoder?fbclid=IwAR0li1wf6kJnZ2rrqIMo_nnKHTVUARBH5ZIfxSvrOSmUZV4yq6wEL8CQT2s)
   - ohem [ref](https://github.com/pilhoon/todolists/issues/168#issuecomment-604383600)
@@ -17,6 +18,5 @@ Welcome to the wiki_public wiki!
   - [images to a pdf](https://github.com/pilhoon/wiki_public/issues/11)
   - youtube
     - [How reliable is your memory? - Elizabeth Loftus](https://www.youtube.com/watch?v=PB2OegI6wvI)
-  - [git](https://github.com/pilhoon/wiki_public/issues/14)
   - [cuda driver install](https://github.com/pilhoon/wiki_public/issues/16)
      
