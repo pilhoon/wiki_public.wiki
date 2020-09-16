@@ -19,4 +19,4 @@ Welcome to the wiki_public wiki!
   - youtube
     - [How reliable is your memory? - Elizabeth Loftus](https://www.youtube.com/watch?v=PB2OegI6wvI)
   - [cuda driver install](https://github.com/pilhoon/wiki_public/issues/16)
-     
+  - [prime numbers](https://github.com/pilhoon/wiki_public/issues/17)
