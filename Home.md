@@ -7,6 +7,7 @@ Welcome to the wiki_public wiki!
   - [matplotlib](https://github.com/pilhoon/wiki_public/issues/8)
   - [PIL Image](https://github.com/pilhoon/wiki_public/issues/12)
   - [pudb](https://github.com/pilhoon/wiki_public/issues/13)
+  - [cProfile](https://github.com/pilhoon/wiki_public/issues/19)
 - [sqlite](https://github.com/pilhoon/wiki_public/issues/9)
 - [shell commands](https://github.com/pilhoon/wiki_public/issues/10)
 - [latex](https://github.com/pilhoon/wiki_public/issues/15)
