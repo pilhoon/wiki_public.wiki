@@ -9,7 +9,7 @@ Welcome to the wiki_public wiki!
     - [PIL Image](https://github.com/pilhoon/wiki_public/issues/12)
     - [pudb](https://github.com/pilhoon/wiki_public/issues/13)
     - [cProfile](https://github.com/pilhoon/wiki_public/issues/19)
-    - multiprocessing #22
+    - [multiprocessing](https://github.com/pilhoon/wiki_public/issues/22)
   - etc
     - [extract images from a pdf file](https://github.com/pilhoon/wiki_public/issues/4#issue-589807026)
     - [ctags](https://github.com/pilhoon/wiki_public/issues/20#issuecomment-751925664)
