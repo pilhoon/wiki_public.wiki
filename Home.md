@@ -2,6 +2,7 @@ Welcome to the wiki_public wiki!
 
 - [python](https://github.com/pilhoon/wiki_public/issues/1)
   - [[pytorch]]
+  - [[pyenv]]
   - libs
     - [pandas](https://github.com/pilhoon/wiki_public/issues/5), [numpy](https://github.com/pilhoon/wiki_public/issues/6)
     - [matplotlib](https://github.com/pilhoon/wiki_public/issues/8)
