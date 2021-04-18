@@ -5,7 +5,7 @@ Welcome to the wiki_public wiki!
   - [pyenv](https://github.com/pilhoon/wiki_public/issues/21)
   - libs
     - [pandas](https://github.com/pilhoon/wiki_public/issues/5), [numpy](https://github.com/pilhoon/wiki_public/issues/6)
-    - [matplotlib](https://github.com/pilhoon/wiki_public/issues/8)
+    - [matplotlib, seaborn](https://github.com/pilhoon/wiki_public/issues/8)
     - [PIL Image](https://github.com/pilhoon/wiki_public/issues/12)
     - [pudb](https://github.com/pilhoon/wiki_public/issues/13)
     - [cProfile](https://github.com/pilhoon/wiki_public/issues/19)
